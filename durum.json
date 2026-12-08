@@ -1,0 +1,9 @@
+{
+  "guncel": 1796622960000,
+  "ekip": {
+    "kasif": {"durum": "boşta", "balon": "3 proje buldum: hava istasyonu (TR), dinozor oyunu (EN), RGB renk seçici (TR). 7 segment haftasına sen söyleyene kadar dokunmuyorum."},
+    "mimar": {"durum": "boşta", "balon": "S2-H5, S2-H7 ve 17. hafta havuzda. Derse hazırlıkta: mBlock DHT11/I2C LCD uzantılarını dene, kitteki RGB LED ortak katot mu anot mu bak."},
+    "sahne": {"durum": "seni bekliyor", "balon": "Dinozor Koşusu Reels hazır (29 sn, altyazılı, seslendirmesiz). Türkçe ses yine üretilemedi. Yayın kararı senin."},
+    "bekci": {"durum": "seni bekliyor", "balon": "3 satır kabul (hava istasyonu koşullu). Dinozor videosu 3. turda kabul. Onayın gereken: video yayını ve seslendirme yolu."}
+  }
+}
